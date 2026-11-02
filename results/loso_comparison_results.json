@@ -1,0 +1,240 @@
+{
+  "models": {
+    "Proposed_11_Optimal_CBM": {
+      "WA (%)": 67.18,
+      "UA (%)": 68.98,
+      "Macro_F1 (%)": 67.72,
+      "confusion_matrix": [
+        [
+          943,
+          106,
+          404,
+          255
+        ],
+        [
+          103,
+          867,
+          59,
+          74
+        ],
+        [
+          130,
+          59,
+          823,
+          72
+        ],
+        [
+          281,
+          160,
+          112,
+          1083
+        ]
+      ]
+    },
+    "Proposed_11_Intervened_Oracle": {
+      "WA (%)": 71.16,
+      "UA (%)": 72.49,
+      "Macro_F1 (%)": 71.47,
+      "confusion_matrix": [
+        [
+          930,
+          107,
+          353,
+          318
+        ],
+        [
+          64,
+          929,
+          81,
+          29
+        ],
+        [
+          166,
+          83,
+          782,
+          53
+        ],
+        [
+          243,
+          58,
+          40,
+          1295
+        ]
+      ]
+    },
+    "Ablation_8_Acoustic_Only_CBM": {
+      "WA (%)": 50.53,
+      "UA (%)": 53.85,
+      "Macro_F1 (%)": 51.08,
+      "confusion_matrix": [
+        [
+          678,
+          145,
+          514,
+          371
+        ],
+        [
+          92,
+          730,
+          56,
+          225
+        ],
+        [
+          191,
+          50,
+          795,
+          48
+        ],
+        [
+          381,
+          449,
+          214,
+          592
+        ]
+      ]
+    },
+    "Baseline_88_eGeMAPS_CBM": {
+      "WA (%)": 57.1,
+      "UA (%)": 59.9,
+      "Macro_F1 (%)": 57.63,
+      "confusion_matrix": [
+        [
+          868,
+          154,
+          404,
+          282
+        ],
+        [
+          110,
+          798,
+          42,
+          153
+        ],
+        [
+          173,
+          44,
+          811,
+          56
+        ],
+        [
+          387,
+          381,
+          187,
+          681
+        ]
+      ]
+    },
+    "Baseline_88_eGeMAPS_Direct": {
+      "WA (%)": 53.61,
+      "UA (%)": 56.43,
+      "Macro_F1 (%)": 54.4,
+      "confusion_matrix": [
+        [
+          739,
+          154,
+          440,
+          375
+        ],
+        [
+          123,
+          741,
+          47,
+          192
+        ],
+        [
+          196,
+          40,
+          787,
+          61
+        ],
+        [
+          389,
+          350,
+          199,
+          698
+        ]
+      ]
+    },
+    "Baseline_BlackBox_WavLM": {
+      "WA (%)": 71.14,
+      "UA (%)": 71.94,
+      "Macro_F1 (%)": 71.73,
+      "confusion_matrix": [
+        [
+          1128,
+          99,
+          214,
+          267
+        ],
+        [
+          119,
+          859,
+          25,
+          100
+        ],
+        [
+          171,
+          24,
+          796,
+          93
+        ],
+        [
+          251,
+          143,
+          90,
+          1152
+        ]
+      ]
+    }
+  },
+  "concept_16_fidelity": {
+    "mean_MAE_zscore": 0.4643,
+    "mean_PCC": 0.7635,
+    "per_concept": {
+      "Pitch_Mean": {
+        "MAE_zscore": 0.2807,
+        "PCC": 0.9181
+      },
+      "Pitch_Variance": {
+        "MAE_zscore": 0.5656,
+        "PCC": 0.6426
+      },
+      "Energy_Mean": {
+        "MAE_zscore": 0.5056,
+        "PCC": 0.8122
+      },
+      "Energy_Variance": {
+        "MAE_zscore": 0.208,
+        "PCC": 0.9602
+      },
+      "Pause_Ratio": {
+        "MAE_zscore": 0.6071,
+        "PCC": 0.4845
+      },
+      "HNR": {
+        "MAE_zscore": 0.3586,
+        "PCC": 0.889
+      },
+      "Spectral_Centroid": {
+        "MAE_zscore": 0.3765,
+        "PCC": 0.8459
+      },
+      "Spectral_Slope_Low": {
+        "MAE_zscore": 0.469,
+        "PCC": 0.7974
+      },
+      "Valence": {
+        "MAE_zscore": 0.5346,
+        "PCC": 0.7129
+      },
+      "Arousal": {
+        "MAE_zscore": 0.5297,
+        "PCC": 0.7468
+      },
+      "Dominance": {
+        "MAE_zscore": 0.6722,
+        "PCC": 0.5888
+      }
+    }
+  }
+}

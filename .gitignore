@@ -1,0 +1,71 @@
+# ==========================================
+# 1. Môi trường ảo Python & Cache biên dịch
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 2. Dữ liệu âm thanh gốc & Đặc trưng nặng (.npz)
+# ==========================================
+# Bỏ qua thư mục chứa 5,531 file âm thanh .wav (nặng & bản quyền IEMOCAP)
+IEMOCAP_preprocessed/wav/
+*.wav
+*.mp3
+*.flac
+
+# Bỏ qua các file embedding WavLM dung lượng lớn (10MB - 250MB, vượt giới hạn 100MB của GitHub)
+# (Giữ lại 2 file CSV nhẹ concepts_acoustic_vad_16.csv và concepts_egemaps_88.csv)
+extracted_features/*.npz
+extracted_features/*.npy
+
+# ==========================================
+# 3. Trọng số mô hình đã huấn luyện (Checkpoints)
+# ==========================================
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+
+# ==========================================
+# 4. Jupyter Notebook, IDE & Hệ điều hành
+# ==========================================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 5. File tạm & Log
+# ==========================================
+*.log
+tmp/
+temp/
+scratch/
+
