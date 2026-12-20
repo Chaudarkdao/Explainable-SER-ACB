@@ -1,0 +1,44 @@
+{
+ "n": 500,
+ "max_abs_diff_vs_stored_embedding": 0.0,
+ "ms_per_utterance_median": 48.4889000072144,
+ "ms_per_utterance_mean": 54.519941021061065,
+ "mean_duration_s": 4.5899488,
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "cbm": {
+  "clean": {
+   "changed": 0.0,
+   "UA": 0.6720996416487534
+  },
+  "noise_30dB": {
+   "changed": 0.176,
+   "UA": 0.6574059767122333
+  },
+  "noise_20dB": {
+   "changed": 0.314,
+   "UA": 0.5884404051136616
+  },
+  "gain_-6dB": {
+   "changed": 0.008,
+   "UA": 0.6753597724787593
+  }
+ },
+ "blackbox": {
+  "clean": {
+   "changed": 0.0,
+   "UA": 0.7193054559527087
+  },
+  "noise_30dB": {
+   "changed": 0.192,
+   "UA": 0.6951880547881104
+  },
+  "noise_20dB": {
+   "changed": 0.358,
+   "UA": 0.5663673859028922
+  },
+  "gain_-6dB": {
+   "changed": 0.024,
+   "UA": 0.7184322878935386
+  }
+ }
+}
